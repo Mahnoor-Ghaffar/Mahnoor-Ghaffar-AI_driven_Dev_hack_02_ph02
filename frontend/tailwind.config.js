@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: 'hsl(var(--primary))',
+          foreground: 'hsl(var(--primary-foreground))',
+        },
+        secondary: {
+          DEFAULT: 'hsl(var(--secondary))',
+          foreground: 'hsl(var(--secondary-foreground))',
+        },
+        destructive: {
+          DEFAULT: 'hsl(var(--destructive))',
+          foreground: 'hsl(var(--destructive-foreground))',
+        },
+        background: 'hsl(var(--background))',
+        foreground: 'hsl(var(--foreground))',
+        card: 'hsl(var(--card))',
+        'card-foreground': 'hsl(var(--card-foreground))',
+        border: 'hsl(var(--border))',
+        /* Additional color scales using RGB values */
+        'primary-50': 'rgb(var(--primary-50))',
+        'primary-100': 'rgb(var(--primary-100))',
+        'primary-500': 'rgb(var(--primary-500))',
+        'primary-600': 'rgb(var(--primary-600))',
+        'primary-700': 'rgb(var(--primary-700))',
+        'secondary-500': 'rgb(var(--secondary-500))',
+        'secondary-600': 'rgb(var(--secondary-600))',
+        'secondary-700': 'rgb(var(--secondary-700))',
+        'accent-500': 'rgb(var(--accent-500))',
+        'accent-600': 'rgb(var(--accent-600))',
+        'error-500': 'rgb(var(--error-500))',
+        'error-600': 'rgb(var(--error-600))',
+        'success-500': 'rgb(var(--success-500))',
+        'warning-500': 'rgb(var(--warning-500))',
+        'gray-50': 'rgb(var(--gray-50))',
+        'gray-100': 'rgb(var(--gray-100))',
+        'gray-200': 'rgb(var(--gray-200))',
+        'gray-300': 'rgb(var(--gray-300))',
+        'gray-400': 'rgb(var(--gray-400))',
+        'gray-500': 'rgb(var(--gray-500))',
+        'gray-600': 'rgb(var(--gray-600))',
+        'gray-700': 'rgb(var(--gray-700))',
+        'gray-800': 'rgb(var(--gray-800))',
+        'gray-900': 'rgb(var(--gray-900))',
+      },
+      screens: {
+        'xs': '475px',
+        'sm': '640px',
+        'md': '768px',
+        'lg': '1024px',
+        'xl': '1280px',
+        '2xl': '1536px',
+      },
+    },
+  },
+  plugins: [],
+}

@@ -1,0 +1,14 @@
+modules/
+.env
+__pycache__/
+venv/
+venv_py311/
+venv_windows/
+*.db
+.next/
+dist/
+frontend_output.log
+.env.local
+.env.local.example
+node_modules/
+
